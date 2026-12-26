@@ -8,7 +8,7 @@ Mine-operations intelligence combining spatial, remote-sensing, production, equi
 
 Mine-site surveying, planning, production, stockpile, equipment, and field reporting may be fragmented across separate systems and teams. Managers may not have a timely, traceable view of topographic change, stockpile volumes, measured progress, or deviations from approved plans.
 
-The product concept aims to connect authorized spatial measurements with approved operational context, while preserving survey quality, source provenance, uncertainty, and qualified human review.
+The product concept aims to connect authorized spatial measurements with approved operational context, while preserving survey quality, source provenance, uncertainty, and qualified human review. The word “risk” in the short description is limited to operational visibility; it does not imply geotechnical stability assessment, safety classification, or autonomous risk decisions.
 
 ## Product positioning
 
