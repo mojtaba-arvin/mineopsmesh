@@ -1,18 +1,43 @@
-# GitHub Repository Bootstrap
+# MineOpsMesh
+
+Mine-operations intelligence combining spatial, remote-sensing, production, equipment, safety, and planning data to monitor mine-site activity, assets, operational performance, and risk.
+
+MineOpsMesh is an exploratory product concept for mine operators and qualified mine personnel. It aims to connect authorized drone imagery, survey data, geospatial surfaces, approved mine plans, production/shift records, and equipment context into traceable measurement and comparison views.
+
+**Status: DEFER.** This documentation records the product concept and research. It does not authorize implementation, drone flights, mine-data processing, operational deployment, or a pilot. No mine operator, problem owner, survey authority, customer, confirmed pilot, legal approval, or numeric acceptance threshold is established.
+
+The initial discovery hypothesis is a human-reviewed survey-to-measurement-to-plan-variance workflow for one authorized mine area, such as a pit/bench or stockpile. Survey-grade ground truth and qualified mine review are essential; imagery-derived measurements are not automatically accepted operational truth.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Measurement and evidence requirements](docs/product/measurement-and-evidence.md)
+- [Data readiness and access requirements](docs/product/data-readiness.md)
+- [Research and reusable references](docs/product/research-landscape.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Product documentation index](docs/product/README.md)
+- [Project positioning and GitHub metadata](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository retains local engineering, security, and agent-recovery guidance. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+The inherited repository-template and agent-recovery documents describe repository maintenance workflows only. They are not MineOpsMesh product architecture, and they do not authorize a product implementation.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions, not MineOpsMesh product functionality.
+
+### Repository template reference
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
 **A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
-
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
-
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
-
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+The inherited baseline describes three repository-maintenance workflows: initialize new repositories, adopt existing repositories through a reviewable assessment, and update explicitly managed shared files from an immutable revision. Those workflows are not MineOpsMesh product capabilities.
 
 ## Why this exists
 
@@ -47,18 +72,17 @@ This makes recovery independent of an individual agent's memory. A replacement a
 
 ## Product scope
 
-See [project positioning and repository metadata](docs/project-positioning.md) for the product problem, intended audience, evidence-based category positioning, and recommended GitHub About metadata.
+The documented concept is mine-operations intelligence for traceable spatial measurements and operational plan comparison. It is not a mine-planning system of record, mineral exploration platform, geotechnical monitoring authority, equipment-health diagnostic system, or autonomous mine-control service.
 
-The product is a **repository template with safe maintenance and repository-native agent recovery**, not a repository fleet manager or autonomous agent runtime.
+- Organize mine-authorized drone imagery, survey observations, geospatial surfaces, pit/bench/stockpile boundaries, approved mine plans, and relevant production/shift context.
+- Support versioned comparisons of pit/bench surface change, stockpile volumes, cut/fill quantities, and measured-versus-planned progress.
+- Preserve coordinate reference, horizontal/vertical datum, survey control, source provenance, acquisition/processing time, and measurement uncertainty.
+- Reconcile measurements with approved production, shift, weighbridge, or equipment records only where the mine authorizes those records and their semantics are understood.
+- Present deviations, data-quality limitations, and evidence to qualified survey, mine-planning, production, or HSE reviewers.
+- Keep acceptance of measurements and all operational decisions with the mine's authorized personnel.
 
-- Each destination repository remains independent and does not need this repository or the Gateway at runtime.
-- Shared updates are limited to explicitly `bootstrap-managed` paths.
-- Project-owned and owner-managed files/settings are preserved.
-- Shared changes are pinned, reviewed in a destination pull request, and validated by that destination's own CI.
-- Agent recovery requires no external database, hosted state server, fleet dashboard, or external queue. GitHub Issues and Actions provide the repository-local state and serialized writer path.
-- A configured Gateway may optionally handle privileged cross-repository operations; it is not the writer or storage layer for the Pending Work snapshot.
+The candidate first workflow is one mine area and one bounded survey/measurement task. Broader production, equipment, safety, prediction, simulation, and digital-twin capabilities remain conditional. No drone provider, sensor, coordinate system, survey method, data integration, processing engine, architecture, deployment, or implementation choice is made by these documents.
 
-See [the accepted template maintenance architecture](docs/architecture/template-maintenance.md), [existing-repository adoption architecture](docs/architecture/bootstrap-adoption-architecture.md), [adoption program #149](https://github.com/mojtaba-arvin/github-repository-bootstrap/issues/149), and [template maintenance issue #19](https://github.com/mojtaba-arvin/github-repository-bootstrap/issues/19).
 
 ## Create a new repository
 
